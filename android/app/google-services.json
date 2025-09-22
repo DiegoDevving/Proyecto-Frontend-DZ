@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1002903131842",
+    "project_id": "proyecto-con-firebase-1",
+    "storage_bucket": "proyecto-con-firebase-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002903131842:android:1581e89cf1e19135f20d5b",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_u1_zavaleta_diego_frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXNOeB9cHpInu_5I85auFzPtR3_Pbyqug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
